@@ -1,0 +1,5 @@
+node_modules
+lcov.info
+coverage
+test
+.env

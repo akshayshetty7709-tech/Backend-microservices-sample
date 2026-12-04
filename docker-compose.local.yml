@@ -1,0 +1,10 @@
+# Local override: build images from source instead of pulling them.
+#   cp .env.example .env
+#   docker compose -f docker-compose.yml -f docker-compose.local.yml up --build
+services:
+  gateway:
+    build: ./services/gateway
+  employee-service:
+    build: ./services/employee-service
+  attendance-service:
+    build: ./services/attendance-service

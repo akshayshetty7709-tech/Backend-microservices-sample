@@ -1,0 +1,15 @@
+{
+  "name": "hrms-attendance-service",
+  "version": "1.0.0",
+  "description": "Attendance API: check-ins stored in PostgreSQL, employees validated via employee-service",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js",
+    "test:ci": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=lcov.info test/*.test.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  },
+  "license": "MIT"
+}
